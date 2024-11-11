@@ -27,3 +27,5 @@ git clone [github repository 주소]
 ```
 ### `[github repository 주소]` 확인 방법
 <img width="719" alt="스크린샷 2024-11-11 오후 1 33 45" src="https://github.com/user-attachments/assets/1b54e0d6-55ce-44b2-980b-720d47b29157">
+
+참조 : https://vegedev.tistory.com/17
